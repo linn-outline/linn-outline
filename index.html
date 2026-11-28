@@ -1,19 +1,34 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src https://firestore.googleapis.com; frame-src https://www.youtube-nocookie.com; media-src https:; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>Your Outline VPN | Linn Diamond Shop</title>
-  <link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src https://firestore.googleapis.com; frame-src https://www.youtube-nocookie.com; media-src https:; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Your VPN | Linn Diamond Shop</title>
+<link rel="stylesheet" href="style.css"><script type="module" src="app.js"></script>
 </head>
 <body>
-  <header><a class="brand" href="https://lindmshop.com" rel="noreferrer"><span class="mark">L</span> LINN <span>DIAMOND SHOP</span></a><span class="tag">VPN DELIVERY</span></header>
-  <main>
-    <section class="intro"><span class="eyebrow">YOUR CONNECTION STARTS HERE</span><h1>A little setup.<br><span>A world of access.</span></h1><p>Your Outline VPN key and a simple guide, all in one place.</p><p lang="my">VPN key ကို copy ကူးပြီး Outline app ထဲတွင် ထည့်သွင်းပါ။</p></section>
-    <div class="layout">
-      <section class="card key-card"><div class="section-label">YOUR VPN ACCESS</div><h2 id="plan">Outline VPN</h2><p id="status" role="status" aria-live="polite">Checking your delivery link…</p><div id="delivery" hidden><label for="access-key">Your personal access key</label><textarea id="access-key" readonly spellcheck="false" rows="4"></textarea><button id="copy" type="button">Copy VPN key</button><p id="copy-status" role="status" aria-live="polite"></p><p id="expiry" class="muted"></p></div><button id="retry" class="secondary" hidden>Try again</button><div class="privacy"><strong>Keep this link private</strong><p>Anyone with this delivery link can view your VPN key. Save it somewhere safe.</p></div><a class="support" href="https://lindmshop.com" rel="noreferrer">Need help? Visit Linn Diamond Shop</a></section>
-      <section class="card guide"><div class="section-label">READY IN A FEW STEPS</div><h2>Let’s get you connected.</h2><ol><li><h3>Install Outline</h3><p>Get the Outline Client for your phone or computer.</p><a href="https://getoutline.org/get-started/" target="_blank" rel="noopener noreferrer">Download Outline</a></li><li><h3>Copy your key</h3><p>Use the “Copy VPN key” button on this page.</p></li><li><h3>Add it & connect</h3><p>Open Outline, add your access key, then tap Connect. Accept the VPN permission if prompted.</p></li></ol><div class="video-heading"><h3>Watch the setup guide</h3><span>VIDEO TUTORIAL</span></div><div id="video" class="video"><p>The video guide will be added soon.<br><span>For now, follow the steps above.</span></p></div></section>
-    </div><footer>LINN DIAMOND SHOP <span>Simple setup. Stay connected.</span></footer>
-  </main>
+<header><a class="brand" href="https://lindmshop.com" rel="noreferrer"><span class="mark">L</span> LINN <span>DIAMOND SHOP</span></a><span class="tag">VPN DELIVERY</span></header>
+<main>
+<section class="intro"><span class="eyebrow">YOUR CONNECTION STARTS HERE</span><h1>A little setup.<br><span>A world of access.</span></h1><p id="intro-copy">Your VPN details and setup guide, all in one place.</p><p id="intro-my" lang="my"></p></section>
+<div class="layout">
+<section class="card key-card"><div class="section-label">YOUR VPN ACCESS</div><h2 id="plan">Your VPN</h2><p id="status" role="status" aria-live="polite">Checking your delivery link…</p>
+<div id="delivery" hidden>
+<div id="outline-fields"><label for="access-key">Your personal access key</label><textarea id="access-key" readonly spellcheck="false" rows="4"></textarea><button id="copy" type="button">Copy VPN key</button></div>
+<div id="express-fields" hidden>
+<label for="account-email">Account email</label><input id="account-email" type="text" readonly autocomplete="off" spellcheck="false"><button id="copy-email" type="button">Copy email</button>
+<label for="account-password">Account password</label><input id="account-password" type="password" readonly autocomplete="off" spellcheck="false"><button id="copy-password" type="button">Copy password</button><button id="show-password" class="secondary" type="button" aria-pressed="false">Show password</button>
+</div>
+<p id="copy-status" role="status" aria-live="polite"></p><p id="expiry" class="muted"></p>
+</div>
+<button id="retry" class="secondary" hidden>Try again</button><div class="privacy"><strong>Keep this link private</strong><p>Anyone with this delivery link can view your VPN details. Save it somewhere safe.</p></div><a class="support" href="https://lindmshop.com" rel="noreferrer">Need help? Visit Linn Diamond Shop</a>
+</section>
+<section class="card guide"><div class="section-label">READY IN A FEW STEPS</div><h2>Let’s get you connected.</h2>
+<ol id="outline-guide"><li><h3>Install Outline</h3><p>Get the Outline Client for your phone or computer.</p><a href="https://getoutline.org/get-started/" target="_blank" rel="noopener noreferrer">Download Outline</a></li><li><h3>Copy your key</h3><p>Use the “Copy VPN key” button on this page.</p></li><li><h3>Add it & connect</h3><p>Open Outline, add your access key, then tap Connect. Accept the VPN permission if prompted.</p></li></ol>
+<ol id="express-guide" hidden><li><h3>Install ExpressVPN</h3><p>Get the official app for your device.</p><a href="https://www.expressvpn.com/latest" target="_blank" rel="noopener noreferrer">Download ExpressVPN</a></li><li><h3>Copy your login details</h3><p>Copy the email and password separately using the buttons on this page.</p></li><li><h3>Sign in & connect</h3><p>Open ExpressVPN and choose the email/password sign-in option where available. If your app requires an email code or activation code, contact the shop for help. Choose a location and connect.</p><a href="https://www.expressvpn.com/support/knowledge-hub/download-vpn-app/" target="_blank" rel="noopener noreferrer">Official device setup guide</a></li></ol>
+<div class="video-heading"><h3>Watch the setup guide</h3><span>VIDEO TUTORIAL</span></div><div id="video" class="video"><p>The video guide will be added soon. For now, follow the steps above.</p></div>
+</section>
+</div><footer>LINN DIAMOND SHOP <span>Simple setup. Stay connected.</span></footer>
+</main>
 </body></html>
+

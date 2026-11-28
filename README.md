@@ -1,5 +1,12 @@
 # Linn Outline delivery page
 
+The page now supports both VPN types at `https://linn-outline.github.io/linn-outline/`:
+
+- `?key=<random-token>&type=outline` shows the Outline key.
+- `?key=<random-token>&type=express` shows separate email/password copy controls.
+
+Firebase decides the actual type (`vpnType: OUTLINE` or `EXPRESSVPN`); mismatching URL types are rejected. Legacy Outline records and links without `type` remain supported. ExpressVPN records contain `email` and `password` instead of `accessKey`. Both use the same expiry/active access rules. Optional ExpressVPN video URL: `expressTutorialUrl` in `config.js`.
+
 A standalone, mobile-friendly GitHub Pages site. The buyer opens `https://linn-outline.github.io/?key=<random-token>`, retrieves their Outline access key from Firestore, copies it, and follows the setup guide. No customer sign-in is required. The sample short token in the request is intentionally not a working delivery token.
 
 ## Finish setup
